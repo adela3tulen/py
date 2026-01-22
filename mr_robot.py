@@ -100,15 +100,15 @@ try:
     elif user_choose == 0 and computer_choose == 1:
         print(gun)
     elif user_choose == 0 and computer_choose == 2:
-        type_text("Vyhrál jsi, počítač prohrává")
+        type_text("prohrál jsem :c, máš štěstí")
     elif user_choose == 1 and computer_choose == 0:
-        type_text("Vyhrál jsi, počítač prohrává")
+        type_text("prohrál jsem :c, máš štěstí")
     elif user_choose == 1 and computer_choose == 2:
         print(gun)
     elif user_choose == 2 and computer_choose == 0:
         print(gun)
     elif user_choose == 2 and computer_choose == 1:
-        type_text("Vyhrál jsi, počítač prohrává")
+        type_text("prohrál jsem :c, máš štěstí")
 
 except ValueError:
     type_text("To není číslo! Musíš zadat 0, 1 nebo 2.")
